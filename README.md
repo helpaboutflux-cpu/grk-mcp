@@ -276,7 +276,7 @@ python3 scripts/make_og.py          # public/og/home.png (1200×630)
 | :--- | :--- |
 | `node scripts/stdio-smoke.mjs` | 로컬 stdio(`dist/stdio.js`) 를 띄워 `initialize → notifications/initialized → ping → tools/list → tools/call` 6종 + 오류 경로 검증 (16항목). `--no-key`로 스냅샷 모드 검증 |
 | `python3 scripts/local_check.py` | SSR/SEO/정적 자산/404/`/api/*`/`/mcp` 67항목 + 전체 응답 비밀 유출 스캔. `LOCAL_BASE=https://grk-mcp.helpaboutflux.workers.dev` 로 배포본 검증 |
-| `python3 scripts/e2e.py` | Playwright E2E 87항목: 데스크톱 1280×800 + 모바일 360×800·390×844·480×800, 프리셋 8개, 카드/JSON 탭, 설정 스니펫 4탭, 복사 버튼(클립보드 내용 확인), 다크/라이트, `?sim=error` 폴백 배지, 가로 넘침 0, 콘솔 오류 0, 실패 요청 0 — `/workspace/downloads/grk-mcp-preview/`에 스크린샷 저장 |
+| `python3 scripts/e2e.py` | Playwright E2E 87항목: 데스크톱 1280×800 + 모바일 360×800·390×844·480×800, 프리셋 8개, 카드/JSON 탭, 설정 스니펫 4탭, 복사 버튼(클립보드 내용 확인), 다크/라이트, `?sim=error` 폴백 배지, 가로 넘침 0, 콘솔 오류 0, 실패 요청 0 — `E2E_OUT`(기본 `/workspace/downloads/grk-mcp-preview/`)에 스크린샷 저장 |
 
 최신 검증 결과(2026-12-22, 배포본 `https://grk-mcp.helpaboutflux.workers.dev`):
 
