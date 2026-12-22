@@ -1,0 +1,52 @@
+{
+  "name": "grk-mcp",
+  "version": "1.0.0",
+  "description": "grk-mcp · 젠랭크 에이전트 허브 — GenRank.com MCP 서버(원격 Streamable HTTP + 로컬 stdio)와 무설치 라이브 플레이그라운드",
+  "type": "module",
+  "license": "MIT",
+  "author": "helpaboutflux-cpu",
+  "homepage": "https://grk-mcp.helpaboutflux.workers.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/helpaboutflux-cpu/grk-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "genrank",
+    "ai-search",
+    "brand-rankings",
+    "cloudflare-workers"
+  ],
+  "bin": {
+    "grk-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build:stdio": "node scripts/build-stdio.mjs",
+    "prepare": "node scripts/build-stdio.mjs",
+    "typecheck": "tsc --noEmit",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "snapshot": "python3 scripts/build_snapshot.py",
+    "og": "python3 scripts/make_og.py",
+    "test:stdio": "node scripts/stdio-smoke.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.86.0"
+  }
+}

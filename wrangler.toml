@@ -1,0 +1,13 @@
+name = "grk-mcp"
+main = "src/worker.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[vars]
+SITE_BASE = "https://grk-mcp.helpaboutflux.workers.dev"
+
+# 시크릿은 `wrangler secret put GENRANK_API_KEY` 로만 주입한다. (.dev.vars.example에는 빈 값만 둔다)
